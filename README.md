@@ -12,3 +12,6 @@
 * [MATH 3480 - Machine Learning](https://drolsonmi.github.io/math3480/) ([MATH 3480 GitHub](https://github.com/drolsonmi/math3480))
 * [PHYS 1020 - Physics of Energy](https://drolsonmi.github.io/phys1020/)
 * [PHYS 1130 - Introduction to Meteorology](https://drolsonmi.github.io/phys1130/)
+
+# Tools
+* [Exam Timer](./tools/ExamTimer.html)
